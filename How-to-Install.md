@@ -13,6 +13,7 @@ _This tutorial is made for [uBlock Origin](https://github.com/gorhill/uBlock), w
 ![](https://i.imgur.com/YkXH9rI.png)
 
 ### After clicking it, copy this: 
-`https://raw.githubusercontent.com/Cinnamon-Unltd/Anti-Kpop-Spammers-Filterlist-for-Twitter/main/AntiKPopSpammersFilterlistTwitter.txt` and click on Apply Changes
+## `https://raw.githubusercontent.com/Cinnamon-Unltd/Anti-Kpop-Spammers-Filterlist-for-Twitter/main/AntiKPopSpammersFilterlistTwitter.txt` 
+and click on Apply Changes
 
 ![](https://i.imgur.com/86Hn6an.png)
