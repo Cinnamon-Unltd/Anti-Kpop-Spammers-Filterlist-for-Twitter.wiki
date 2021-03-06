@@ -1,6 +1,6 @@
 _This tutorial is made for [uBlock Origin](https://github.com/gorhill/uBlock), which you should use instead of AdBlock Plus or other adblockers_
 
-[The raw URL for the ones that already know](#how-to-install#after-clicking-it-copy-this))
+[The raw URL for the ones that already know](#after-clicking-it-copy-this)
 
 
 ### Click on the uBlock Origin icon
